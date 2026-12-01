@@ -34,7 +34,9 @@ import time
 from typing import Optional, Sequence
 import zlib
 
-__copyright__ = "Copyright (c) 2024 Cisco Systems. All rights reserved."
+# Copyright 2026 Cisco Systems, Inc. and its affiliates
+# 
+# SPDX-License-Identifier: Apache-2.0
 __author__ = ["Mikis Zafeiroudis (mzafeiro)"]
 __version__ = "3.0"
 
