@@ -117,5 +117,5 @@ Only process bundles from trusted sources, and ensure sufficient disk space.
 
 ## License and Support
 
-This project is licensed under the [Cisco Sample Code License](LICENSE).
+This project is licensed under the [Apache License 2.0](https://github.com/CiscoDevNet/cisco-firewall-troubleshoot-extractor/blob/main/LICENSE).
 The script is provided as-is and is not supported by Cisco TAC.
